@@ -76,7 +76,7 @@ The **Car Parking Management System** is a web-based application developed using
 * **Frontend:** HTML, CSS, Bootstrap
 * **Backend:** PHP
 * **Database:** MySQL
-* **Server:** XAMPP / WAMP
+* **Server:** XAMPP 
 
 
 
